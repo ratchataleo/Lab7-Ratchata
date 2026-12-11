@@ -9,7 +9,7 @@ int main() {
     cin >> s;
 
     int n = static_cast<int>(s.length());
-    bool foundExactThree = false;
+    int good = 0;
 
     int i = 0;
     while (i < n) {
@@ -20,14 +20,14 @@ int main() {
                 i++;
             }
             if (count == 3) {
-                foundExactThree = true;
+                good = 1;
             }
         } else {
             i++;
         }
     }
 
-    if (foundExactThree) {
+    if (good == 1) {
         cout << "Good password.\n";
     } else {
         cout << "Bad password.\n";
